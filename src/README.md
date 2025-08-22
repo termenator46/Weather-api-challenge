@@ -5,4 +5,4 @@
 2. Navigate to the project directory:
    ```bash
    mvn clean compile
-   mvn exec:java -Dexec.mainClass=WeatherApp -Dexec.args=YOUR_API_KEY
+   mvn exec:java -Dexec.mainClass=WeatherApp -Dexec.args=1c649aa7a201487cb5a143223252208
